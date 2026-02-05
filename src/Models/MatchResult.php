@@ -11,7 +11,7 @@ class MatchResult
         public CarbonInterface $date,
         public string $homeTeamName,
         public string $awayTeamName,
-        public string $result,
+        public ?string $result,
     ) {
     }
 }
