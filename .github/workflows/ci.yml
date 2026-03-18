@@ -30,7 +30,7 @@ jobs:
 
       - name: Execute static analysis
         run: |
-          composer analyze
+          composer analyse
 
       - name: Execute code style
         run: |
